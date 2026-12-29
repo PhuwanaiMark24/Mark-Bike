@@ -301,7 +301,7 @@ erDiagram
 - [ ] Add an admin role and an admin page to add bikes and change prices
 - [ ] Check form and API input with Zod
 - [ ] Save each order in one step
-- [ ] Put the app online
+- [x] Put the app online
 
 ## Credits
 

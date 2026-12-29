@@ -46,12 +46,7 @@ export default function PaymentPage() {
           bikeName={`${totalAmount} item(s)`}
           price={total ?? 0}
           onPaid={async () => {
-            const items = await fetchCartItems;
-            const res = await fetch("/api/orders", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ items }),
-            });
+            const res = await fetch("/api/orders", { method: "POST" });
 
             if (!res.ok) {
               const err = await res.json().catch(() => ({}));
