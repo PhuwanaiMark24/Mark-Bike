@@ -18,7 +18,7 @@ export async function GET() {
     return NextResponse.json({ calculator: data ?? null });
 }
 
-export async function PUT(req: Response) {
+export async function PUT(req: Request) {
     const { userId } = await auth();
 
     if(!userId){
