@@ -1,5 +1,7 @@
 # Mark Bike
 
+**Live demo:** https://mark-bike.vercel.app (sign-up required; payment is simulated, so do not enter real card details)
+
 A full-stack bike shop web app for riders in Bangkok who care about the environment.
 I designed it in Figma first, then built it with Next.js, Clerk, and PostgreSQL.
 
